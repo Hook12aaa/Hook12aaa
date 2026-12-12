@@ -41,7 +41,7 @@
 
 ---
 
-### Apple Silicon / MLX Model Optimsation Research 
+### Apple Silicon / MLX Model Optimisation Research 
 
 **[qwen3-mlx](https://github.com/Hook12aaa/qwen3-mlx)** - C++23 inference engine for Qwen3-4B on Apple Silicon. 125 tok/s, 1.62× llama-cli throughput, OpenAI-compatible streaming server, no Python runtime. Built by failing five optimisation hypotheses and landing one (quantized tied lm_head bandwidth).
 
@@ -54,7 +54,9 @@
 
 ---
 
-### Web Apps
+### Apps
+
+**[Vocal](https://github.com/Hook12aaa/vocal)** - Free local dictation for Mac and Android. Click, speak, click, and your words are typed into whatever app you were in. Runs NVIDIA's Parakeet on-device, so there's no account, no subscription and no cloud.
 
 **[CamEvents.org](https://camevents.org)** - Aggregates 25 sources of startup, innovation and research events across Cambridge into one filterable page. Zero cost, zero accounts, no monetisation — reached 1000+ users.
 
